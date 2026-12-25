@@ -44,7 +44,6 @@ from pages import (
     seller_sales,
     sensors,
     settings as settings_page,
-    voice_assistant,
 )
 
 PROJECT_ROOT = Path(__file__).resolve().parent
@@ -81,7 +80,6 @@ SELLER_NAV_ITEMS = [
     ("🍾  Bottling & Sales", seller_sales.render),
     ("📡  Sensors & Relays", sensors.render),
     ("🤖  AI Assistant", ai_assistant.render),
-    ("🎙️  Voice Assistant", voice_assistant.render),
     ("📄  Reports & QR", reports.render),
     ("⚙️  Settings", settings_page.render),
 ]

@@ -27,7 +27,6 @@ banana_biofertilizer_ai/
 │   ├── monitoring.py
 │   ├── sensors.py
 │   ├── ai_assistant.py
-│   ├── voice_assistant.py
 │   ├── analytics.py
 │   ├── reports.py
 │   ├── project_info.py
@@ -42,7 +41,6 @@ banana_biofertilizer_ai/
 │   ├── chatbot.py           # Configurable LLM client + grounded rule-based fallback
 │   ├── analysis.py          # Rule-based trends, slopes, IQR anomaly checks
 │   └── prediction.py        # Scikit-learn pipeline (gated on real labelled data)
-├── components/voice_widget/
 │   └── index.html           # Web Speech API push-to-talk STT/TTS widget
 ├── hardware/
 │   ├── esp32_code.ino       # ESP32 Arduino IDE sketch (pH, DS18B20, TDS/EC)
@@ -151,13 +149,6 @@ Or use the built-in **API Simulator** directly on the **ESP32 Sensor Monitoring*
 4. Perform two-point pH calibration (pH 4.01 and pH 6.86/7.00 buffers) and TDS calibration before collecting experimental measurements. See the **Sensor Calibration Guide** tab inside the app.
 
 ---
-
-## Voice Assistant Notes
-
-- Uses the browser's built-in **Web Speech API** (`SpeechRecognition` + `speechSynthesis`) inside a custom bidirectional Streamlit component.
-- Works best in **Google Chrome** or **Microsoft Edge** on `localhost` or HTTPS with a standard microphone and speakers.
-- Operates in **push-to-talk** mode (tap the microphone orb to speak); it does **not** claim continuous wake-word listening.
-- Quick command buttons and a text input fallback are provided for browsers without Speech Recognition support.
 
 ---
 
