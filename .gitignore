@@ -1,0 +1,15 @@
+# Secrets & local config
+.env
+hardware/config.h
+
+# Runtime database
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# Python caches
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/

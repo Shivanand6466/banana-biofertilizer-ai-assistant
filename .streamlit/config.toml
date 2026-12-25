@@ -1,0 +1,17 @@
+[theme]
+primaryColor = "#2E7D32"
+backgroundColor = "#F7FAF5"
+secondaryBackgroundColor = "#EDF3E8"
+textColor = "#1B2E1E"
+font = "sans serif"
+
+[client]
+# Keep custom sidebar navigation using the pages/ module structure
+showSidebarNavigation = false
+
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = false
+enableWebsocketCompression = false
+websocketPingInterval = 25
